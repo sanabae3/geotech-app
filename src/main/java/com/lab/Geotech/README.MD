@@ -52,7 +52,7 @@ A **secure, stateless, JWT + HttpOnly refresh token** authentication system with
 
 ## Authentication Flow
 
-```mermaid
+```mermaid diagram 
 sequenceDiagram
     participant Browser
     participant Angular
